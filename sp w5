@@ -1,0 +1,15 @@
+#include <iostream>
+using namespace std;
+int main() {
+	int num;
+	int multyplu = 0;
+	setlocale(0, "");
+	int score = 1;
+	cout << "Какое число умножаем?\n";
+	cin >> num;
+	while (score < 11) {
+		multyplu = num * score;
+		cout << num << " X " << score << " = " << multyplu << endl;
+		score++;
+	}
+}
